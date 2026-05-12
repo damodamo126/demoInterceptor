@@ -1,0 +1,45 @@
+{
+  "info": {
+    "_postman_id": "cbc90e77-bf2a-40fa-bfca-a1b018c02c59",
+    "name": "Interceptors",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54284260",
+    "_collection_link": "https://go.postman.co/collection/54284260-cbc90e77-bf2a-40fa-bfca-a1b018c02c59?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "timeGet",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"modelName\": \"Tesla Model 3\",\r\n    \"type\": \"COUPE\",\r\n    \"color\": \"BIANCO\",\r\n    \"description\": \"Auto elettrica\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/time",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "time"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GoneGet",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
